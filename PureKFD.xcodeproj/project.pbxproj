@@ -582,7 +582,7 @@
 /* Begin PBXLegacyTarget section */
 		65916F392C9532C3005C8462 /* SparseBox */ = {
 			isa = PBXLegacyTarget;
-			buildArgumentsString = "$(ACTION) build_sparsebox.sh";
+			buildArgumentsString = "build_sparsebox.sh";
 			buildConfigurationList = 65916F3A2C9532C3005C8462 /* Build configuration list for PBXLegacyTarget "SparseBox" */;
 			buildPhases = (
 			);
