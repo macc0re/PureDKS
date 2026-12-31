@@ -36,6 +36,9 @@ public class RepoHandler: ObservableObject {
                     URL(string: "https://raw.githubusercontent.com/HackZy01/aurora/main/purekfd.json")!, // Aurora - Built for PureKFD
                     URL(string: "https://raw.githubusercontent.com/YangJiiii/YangJiiii.github.io/main/file/Repo/purekfd.json")!, // YangJiii's Repo - Built for PureKFD
                     URL(string: "https://raw.githubusercontent.com/dobabaophuc1706/misakarepo/main/purekfd.json")!, // Phuc Do's Repo - Built for PureKFD
+                    // Mac.Core Repositories
+                    URL(string: "https://raw.githubusercontent.com/macc0re/DarkCore-Repository/main/repo.json")!, // DarkCore - Mac.Core
+                    URL(string: "https://raw.githubusercontent.com/macc0re/Terminus27-Repository/main/repo.json")!, // Terminus27 - Mac.Core
                     // Picasso Repos
                     URL(string: "https://raw.githubusercontent.com/sourcelocation/Picasso-test-repo/main/manifest.json")!, // Beta Picasso Repo
                     URL(string: "https://raw.githubusercontent.com/BomberFish/PicassoRepos/master/Essentials/manifest.json")!, // Main Picasso Repo
