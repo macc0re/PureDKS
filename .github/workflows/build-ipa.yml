@@ -31,20 +31,22 @@ jobs:
         with:
           xcode-version: "16.4"
 
-      - name: Show Xcode version
-        run: xcodebuild -version
+      - name: Show Xcode version and available schemes
+        run: |
+          xcodebuild -version
+          xcodebuild -list -project PureKFD.xcodeproj
 
       - name: Resolve Swift packages
         run: |
           xcodebuild -resolvePackageDependencies \
             -project PureKFD.xcodeproj \
-            -scheme PureKFD
+            -scheme purekfd
 
       - name: Archive PureDKS
         run: |
           xcodebuild archive \
             -project PureKFD.xcodeproj \
-            -scheme PureKFD \
+            -scheme purekfd \
             -configuration Release \
             -sdk iphoneos \
             -destination 'generic/platform=iOS' \
