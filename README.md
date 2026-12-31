@@ -9,7 +9,7 @@
   •
   <strong><a href="https://discord.gg/cCSwxqdvzx">Discord</a></strong>
   •
-  <strong><a href="https://twitter.com/Lrdsnow101">Twitter</a></strong>
+  <strong><a href="https://x.com/davidvelzqtpx4?s=11">Twitter</a></strong>
 </p>
 
 ## Overview
@@ -18,7 +18,7 @@ PureDKS is a Mac.Core-maintained derivative of Lrdsnow's PureKFD v6 codebase. Th
 
 ## Getting Started
 
-1. **Compatibility:** Ensure your iOS device is running an iOS version 14.0 through 18.0/18.1b4.
+1. **Compatibility:** Ensure your iOS device is running an iOS version 14.0 through 26.0.1/27.2.1.
 3. **Installation:** Download PureKFD from the [github releases](https://github.com/PureKFD/PureKFD/releases/latest) for the latest release or [our discord](https://discord.gg/cCSwxqdvzx) for the latest betas.
 4. **Customize:** Explore the vast array of tweaks, personalize your iOS experience, and make your device truly yours.
 
