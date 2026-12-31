@@ -2,7 +2,7 @@
   <img align="right" height="140" src="https://github.com/PureKFD/PureKFD/blob/v6/Icon.png?raw=true" alt="PureKFD Logo" style="float: right; border-radius: 10px;"/>
 </p>
 
-<h1 align="left">PureKFD - The Purest iOS Toolbox</h1>
+<h1 align="left">PureDKS — Mac.Core iOS Customization Project</h1>
 
 <p align="left">
   <strong><a href="https://github.com/PureKFD/PureKFD/releases/latest">Download</a></strong>
@@ -14,7 +14,7 @@
 
 ## Overview
 
-PureKFD is an exploit based Jailed Package Manager, supporting iOS versions 14.0 through 18.0/18.1b4 using SparseRestore `CVE-2024-44252`, KFD `CVE-2023-41974`, and MDC `CVE-2022-46689`. PureKFD allows users to customize their experience through a user-friendly interface, utilizing community-developed tweaks available from the community’s repositories.
+PureDKS is a Mac.Core-maintained derivative of Lrdsnow's PureKFD v6 codebase. This repository begins by preserving the upstream project structure and interface while introducing its own identity, repository catalog configuration, and independently maintained changes. Compatibility and feature support must be verified per device and OS version; the upstream compatibility information is not a guarantee for PureDKS.
 
 ## Getting Started
 
@@ -33,15 +33,16 @@ PureKFD is an exploit based Jailed Package Manager, supporting iOS versions 14.0
 
 ## Building
 
-1. install theos and ensure its in ~/.zshrc
-2. clone this repo recursively
-3. open in xcode
-4. build purekfd
+1. Install the project prerequisites, including Theos where required by the upstream build.
+2. Clone this repository recursively.
+3. Open the project in Xcode.
+4. Build the PureDKS target after its bundle and display settings have been configured.
 
 ## Credits
 
-- [Lrdsnow](https://github.com/lrdsnow): Main Developer
-- rest of the credits can be found in the License
+- [Lrdsnow](https://github.com/Lrdsnow): Original PureKFD developer and upstream codebase.
+- Mac.Core: PureDKS fork maintenance and independent changes.
+- Additional upstream credits and license terms are preserved in the repository.
 
 ### Disclaimer
 This project is intended for educational purposes only. The code provided in this repository is designed to demonstrate concepts related to software exploitation and system vulnerabilities within a controlled, legal, and ethical environment. It should never be used for malicious purposes under any circumstances.
